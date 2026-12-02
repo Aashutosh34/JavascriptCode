@@ -47,3 +47,10 @@ console.log('---------------------------------------------');
         console.log('Hello world virtual');
     }
 )();
+
+
+(
+    function () {
+        console.log('Hello amit you created new branch for practice');
+    }
+)();
